@@ -236,7 +236,7 @@ export function App() {
           </div>
           <div className="flex items-center gap-4 text-[11px]">
             <span>Theme: <strong>{theme.name}</strong></span>
-            <span>Local Web Sync: <strong>http://10.13.2.218:5173</strong></span>
+            <span>Local Web Sync: <strong>http://10.253.241.190:5173</strong></span>
             <span>Zero-Scraping Privacy Protocol</span>
           </div>
         </div>
@@ -253,7 +253,7 @@ export function App() {
         lanIp={
           typeof window !== "undefined" && window.location.hostname !== "localhost" && window.location.hostname !== "127.0.0.1"
             ? window.location.hostname
-            : "10.13.2.218"
+            : "10.253.241.190"
         }
         port={5173}
       />

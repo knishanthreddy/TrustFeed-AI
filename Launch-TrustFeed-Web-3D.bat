@@ -18,7 +18,7 @@ echo ---------------------------------------------------------------------
 echo  HOW TO ACCESS RIGHT NOW:
 echo.
 echo  PC Browser:      http://localhost:5173
-echo  Mobile Phone:    http://10.13.2.218:5173
+echo  Mobile Phone:    http://10.253.241.190:5173
 echo.
 echo  Tip: On your phone browser (Chrome/Safari), tap "Add to Home Screen"
 echo       for a full native app experience with zero store install!
