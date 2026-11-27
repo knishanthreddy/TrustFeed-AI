@@ -25,7 +25,23 @@ An AI-powered, mobile-first social media and fact-checking platform with an inte
 
 ## 🚀 Quick Start
 
-### 1. Launch the 3D Web Application
+### ⚡ Deploy to Vercel in 1-Click
+
+This repository is fully configured for zero-setup deployment on **[Vercel](https://vercel.com)** with root and subfolder fallback routing.
+
+1. Go to **[vercel.com/new](https://vercel.com/new)** and import your GitHub repository (`knishanthreddy/TrustFeed-AI`).
+2. **Framework Preset**: Vercel will automatically detect **Vite**.
+3. **Build & Output Settings**: Pre-configured automatically via `vercel.json`:
+   - **Build Command**: `npm --prefix web install && npm --prefix web run build` (or `npm run build`)
+   - **Output Directory**: `web/dist`
+   - **Install Command**: `npm --prefix web install`
+4. Click **Deploy**. Your live 3D web application will be live globally in ~45 seconds!
+
+*(Alternatively, if you set the **Root Directory** setting to `web` during import, `web/vercel.json` will seamlessly handle client-side SPA routing).*
+
+---
+
+### 1. Launch the 3D Web Application Locally
 ```bash
 cd web
 npm install

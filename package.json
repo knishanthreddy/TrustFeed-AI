@@ -1,0 +1,22 @@
+{
+  "name": "trustfeed-ai-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TrustFeed AI - 3D Truth Engine & Social Media Platform",
+  "scripts": {
+    "build": "npm --prefix web install && npm --prefix web run build",
+    "dev": "npm --prefix web run dev",
+    "start": "npm --prefix web run preview"
+  },
+  "keywords": [
+    "trustfeed",
+    "fact-checking",
+    "ai",
+    "threejs",
+    "react",
+    "vite",
+    "verification"
+  ],
+  "author": "TrustFeed Team",
+  "license": "MIT"
+}
