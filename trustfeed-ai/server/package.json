@@ -1,0 +1,18 @@
+{
+  "name": "trustfeed-ai-backend",
+  "version": "1.0.0",
+  "description": "Secure Backend Proxy for TrustFeed AI - Keeps API Keys and Service Roles safe",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "trustfeed",
+    "fact-checking",
+    "gemini",
+    "supabase"
+  ],
+  "author": "TrustFeed AI Team",
+  "license": "MIT"
+}
